@@ -1,0 +1,1 @@
+* Check how to read text files in Unity
