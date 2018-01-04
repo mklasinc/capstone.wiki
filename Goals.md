@@ -1,6 +1,5 @@
-- [x] networked data input works on another computer</br>
-It does work provided: </br>
-* the networked devices are on the same network
+- [x] networked data input works on another computer   
+* it works if the networked devices are on the same network
 * the ports match
 - [ ] networked data input works on the tablet
 - [ ] vuforia supports runtime size changes
