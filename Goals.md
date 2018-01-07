@@ -8,7 +8,14 @@
 - [ ] combine osc receiver and vuforia code
 - [ ] design/construct the stick
 
-### January 7
+## January 7
+#### goals
 - [ ] send the reviewed IRB
 - [ ] make sure the app can also send data back
 - [ ] 
+
+#### progress
+- [tutorial](https://gamedevelopment.tutsplus.com/tutorials/introduction-to-vuforia-on-unity-for-creating-augmented-reality-applications--cms-27693) on adding a script to Vuforia
+- stack overflow [thread](https://stackoverflow.com/questions/34504888/vuforia-namespace-not-found) on vuforia namespace
+- book on [making AR games](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/reader.action?docID=1362586&query=), which includes an example on Unity scripting with Vuforia
+
