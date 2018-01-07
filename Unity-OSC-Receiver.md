@@ -3,4 +3,4 @@ Mike Haevers, the author, even wrote a [blogpost](http://mikeheavers.com/tutoria
 ---
 ## Notes
 - [x] Size change works on the computer
-- [ ] Size change works on the tablet
+- [x] Size change works on the tablet
