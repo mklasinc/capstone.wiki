@@ -8,3 +8,7 @@
 - [ ] combine osc receiver and vuforia code
 - [ ] design/construct the stick
 
+### January 7
+- [ ] send the reviewed IRB
+- [ ] make sure the app can also send data back
+- [ ] 
