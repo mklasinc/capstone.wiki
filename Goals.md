@@ -8,11 +8,16 @@
 - [ ] combine osc receiver and vuforia code
 - [ ] design/construct the stick
 
-## January 7
+## January
 #### goals
 - [ ] send the reviewed IRB
 - [ ] make sure the app can also send data back
 - [ ] 
+
+#### Data flow
+- Matlab signals to Unity that trial is underway   
+- when the trial boolean is true and Vuforia finds its target, Unity sends a message to Matlab that data collection can proceed   
+- if, during a trial, Vuforia loses track of the target, Unity tells Matlab to render the glasses opaque
 
 #### progress
 - [tutorial](https://gamedevelopment.tutsplus.com/tutorials/introduction-to-vuforia-on-unity-for-creating-augmented-reality-applications--cms-27693) on adding a script to Vuforia
