@@ -4,3 +4,5 @@
 </br>
 
 _You can produce a text file in Matlab before the beginning of the experiment. Or you just check the validity of trials in Matlab._
+
+#### Parsing Strings in Unity
