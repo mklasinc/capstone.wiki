@@ -9,10 +9,14 @@
 - [ ] design/construct the stick
 
 ## January
-#### goals
-- [ ] send the reviewed IRB
-- [ ] make sure the app can also send data back
-- [ ] 
+### goals
+#### Yet to be completed
+- [ ] send in the updated IRB proposal
+- [ ] split the Unity functionality into functionally distinct units
+- [ ] translate Max patcher used for testing into Matlab code ready to be integrated with the experiment code
+
+#### Completed
+- [x] make sure the app can also send data back
 
 #### Data flow
 - Matlab signals to Unity that trial is underway   
