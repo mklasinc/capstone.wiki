@@ -28,3 +28,6 @@
 - stack overflow [thread](https://stackoverflow.com/questions/34504888/vuforia-namespace-not-found) on vuforia namespace
 - book on [making AR games](https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/reader.action?docID=1362586&query=), which includes an example on Unity scripting with Vuforia
 
+### FEB 1
+- [ ] can send data to mac
+- [ ] can send data internally
