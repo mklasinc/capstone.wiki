@@ -20,7 +20,9 @@ TF = contains(chr,'onion')
 // 1
 ```
 
-
+### Display variables
+- [disp](https://www.mathworks.com/help/matlab/ref/disp.html)
+To chain variables and text together
 
 #UDP
 ### Asynchronous UDP
