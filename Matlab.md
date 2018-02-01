@@ -1,9 +1,26 @@
-#Strings
-- Determining whether a [string contains another string](https://www.mathworks.com/help/matlab/ref/contains.html)
+# Strings
+
+### Split
+- [strsplit](https://www.mathworks.com/help/matlab/ref/strsplit.html?requestedDomain=true)
+Based on the delimiter it returns a cell array.
+```c#
+data = '1.21, 1.985, 1.955, 2.015, 1.885';
+C = strsplit(data,', ');
+// C = 1x6 cell array
+// {'1.21'}    {'1.985'}    {'1.955'}    {'2.015'}    {'1.885'}    {0x0 char}
+```
+
+### Include
+- [contains](https://www.mathworks.com/help/matlab/ref/contains.html) method
+It returns 1 if the pattern is matched and 0 if it is not.
 ```c#
 chr = 'peppers, onions, and mushrooms';
 TF = contains(chr,'onion')
+// TF = logical
+// 1
 ```
+
+
 
 #UDP
 ### Asynchronous UDP
