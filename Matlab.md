@@ -1,3 +1,7 @@
+# Shortcuts
+### Commenting
+- cmd + R [comment out]
+- cmd + T [uncomment]
 # Strings
 
 ### Split
