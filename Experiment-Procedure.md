@@ -17,12 +17,12 @@
 ### During trial
 - [ ] if the tablet application loses track of the target, the goggles go opaque and the trial is deemed invalid **(Unity --> Matlab & Matlab & Unity)**
 - [ ] when the markers on the hand are sufficiently close to the rod, the goggles become opaque **(Matlab --> goggles)**
-- tablet app is informed that the the sensitive period with regards to virtual sphere tracking is done **(Matlab --> Unity)**
-- data capture stops after the markers rest on the rod for a sufficient amount of time **(Matlab)**
-- a beep signals the end of the trial **(Matlab)**
+- [ ] tablet app is informed that the the sensitive period with regards to virtual sphere tracking is done **(Matlab --> Unity)**
+- [ ] data capture stops after the markers rest on the rod for a sufficient amount of time **(Matlab)**
+- [ ] a beep signals the end of the trial **(Matlab)**
 
 ### Post trial
-- participant is instructed to put their hand to the starting position
-- the spheres/QR codes are replaced by the experimenter
-- the new stimulus is adjusted to ensure proper QR code tracking by the tablet application
-- send info about the condition and sphere sizes to the tablet App **(Matlab --> Unity)**
+- [ ] participant is instructed to put their hand to the starting position
+- [ ] the spheres/QR codes are replaced by the experimenter
+- [ ] the new stimulus is adjusted to ensure proper QR code tracking by the tablet application
+- [ ] send info about the condition and sphere sizes to the tablet App **(Matlab --> Unity)**
