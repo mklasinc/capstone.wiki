@@ -1,3 +1,9 @@
+## FOR TOMORROW
+- [] money
+- [] another box for the spheres
+- [] forms
+- [] visibility threshold??
+
 ## PRINTING / CUTTING
 - [x] make a box for all the spheres
 - [x] 3d print the stoppers 
