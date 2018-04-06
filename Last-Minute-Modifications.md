@@ -1,7 +1,6 @@
 ## PRINTING / CUTTING
 - [x] make a box for all the spheres
-- [ ] 3d print the stoppers 
-- [] make 
+- [x] 3d print the stoppers 
 
 ## TOOLS
 - [x] tack it! also check the double sided paper
@@ -19,6 +18,10 @@
 - [] have 4x50 dirhams ready
 - [] print consent forms
 - [] print experimenter script
+- [] have pens ready
+- [] buy yourself some water
+- [] after half an hour - you might take a break
+
 
 
 
